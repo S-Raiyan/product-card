@@ -1,0 +1,99 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.6s ease;
+  padding: 20px;
+}
+
+/* Glass Card */
+.glass {
+  width: 720px;
+  max-width: 100%;
+  display: flex;
+  gap: 30px;
+  padding: 30px;
+  border-radius: 22px;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(22px);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.35);
+}
+
+/* Left Side */
+.card-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.price {
+  font-size: 20px;
+  margin: 12px 0 20px;
+  color: #e5e7eb;
+}
+.campany{
+  font-size: 40px;
+  font-weight: 600;
+  color: white;
+}
+/* Colors */
+.colors {
+  display: flex;
+  gap: 14px;
+}
+
+.colors button {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.colors button:hover {
+  transform: scale(1.2);
+}
+
+/* Right Side */
+.card-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-img {
+  width: 260px;
+  max-width: 100%;
+  transition: transform 0.4s ease;
+}
+
+.product-img:hover {
+  transform: scale(1.08) rotate(-2deg);
+}
+
+/* 📱 Mobile */
+@media (max-width: 768px) {
+  .glass {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .colors {
+    justify-content: center;
+  }
+}
+
+.colors button{
+  box-shadow: 0 0 0 2px
+  rgba(255,255,255,0.3);
+}
